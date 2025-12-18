@@ -1,0 +1,5 @@
+ID;Nom;Prenom;Jour;Mois;Annee;Age;Sexe;Poids;Taille;Maladie;Adresse;Email;Centre;Abonnement
+1234567;ka;nounou;31;12;2025;34;F;"55,00";"51,00";Sein;rue al;nou@gmail.com;C;Trimestriel
+0000;ka;rami;23;12;2025;77;M;"105,00";"100,00";Chronique;rue france;rami@gmail.com;C;Mensuel
+15156;ka;salem;01;07;2022;52;M;"68,00";"89,00";Sein;rue luxembourg;salem@gmail.com;C;Mensuel
+33333;souissi;salah;23;12;1990;63;M;"77,00";"78,00";traumatique;rue kar;salah@gmail.com;C;Annuel

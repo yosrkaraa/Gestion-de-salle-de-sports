@@ -1,0 +1,3 @@
+1234567;ka nounou;nou@gmail.com;11111
+00009;sou narine;narine@gmail.com;00000
+121213;souissi nizar;nizar@gmail.com;0000

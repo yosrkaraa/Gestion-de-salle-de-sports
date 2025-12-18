@@ -1,0 +1,10 @@
+15250990;Yoga;03/03/2025;03;A;Salle 1
+15250990;Natation;01/01/2024;01;B;Salle 1
+dqe;Boxe;01/01/2024;01;E;salle 4
+15250990;Natation;03/05/2024;05;C;salle 3
+00000;Natation;5;5;2024;2;B;salle 2
+101010;Natation;1;1;2025;8;B;Salle 1
+15250990;Yoga;1;1;2025;8;C;salle 4
+852;Boxe;1;1;2025;1;B;salle 2
+15250990;Yoga;1;1;2024;1;C;Salle 1
+15250990;Fitness;1;1;2024;1;C;salle 3

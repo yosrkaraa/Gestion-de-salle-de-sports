@@ -1,0 +1,9 @@
+Fitnesse;03/03/2024;03;A;Ballon;5;salle 2
+15250990;Dance;02/03/2024;03;C;Tapis;5;salle 2
+15250990;Natation;12/03/2024;05;C;Ballon;3;salle 5
+15250990;Natation;01/01/2024;01;C;Ballon;1;Salle 1
+18888;yoga;01/01/2024;01;C;Tapis;1;salle 2
+1515;Dance;01/01/2024;01;B;Filet Chaise;1;salle 2
+1515;Dance;01/01/2024;01;B;Filet Chaise;1;salle 2
+151515;Natation;05/04/2024;02;C;Ballon;1;salle 2
+15250990;Fitnesse;01/01/2024;01;C;Filet Chaise;1;salle 2

@@ -1,0 +1,2 @@
+mohamed ;1;1;Matin;pack de seances;perte
+ranim;3;1;Apres-midi;suivi nutritionnel;gain

@@ -1,0 +1,6 @@
+1234567;ka;nounou;31;12;2025;34;F;55,00;51,00;Sein;rue al;nou@gmail.com;C;Trimestriel
+15156;ka;salem;01;07;2022;52;M;68,00;89,00;Sein;rue luxembourg;salem@gmail.com;C;Mensuel
+33333;souissi;salah;23;12;1990;63;M;77,00;78,00;traumatique;rue kar;salah@gmail.com;C;Annuel
+12345678;mbarek;monia;23;12;2022;42;F;60,00;100,00;metaboliques;rue avril;monia@gmail.com;C;Trimestriel
+00009;sou;narine;23;12;2019;51;F;96,00;68,00;Sein;rue marseille;narine@gmail.com;C;Mensuel
+121213;souissi;nizar;23;12;2022;56;M;89,00;100,00;Sein;rue jazeyer;nizar@gmail.com;C;Mensuel
